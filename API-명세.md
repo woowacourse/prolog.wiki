@@ -20,9 +20,11 @@ POST
 
 request
 
+(github 인증 토큰)
+
 ```json
 {
-    accessToken: 'string' // github 인증 토큰
+    accessToken: 'string'
 }
 ```
 
