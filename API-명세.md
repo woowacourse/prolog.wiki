@@ -8,9 +8,9 @@ response
 
 ```markdown
 {
-	id: '' ,
-	nickname: '',
-	image: '',
+    id: '' ,
+    nickname: '',
+    image: '',
 }
 ```
 
@@ -22,7 +22,7 @@ request
 
 ```json
 {
-	accessToken: 'dafjdkal123jhdjakdalf' // github 인증 토큰
+    accessToken: 'string' // github 인증 토큰
 }
 ```
 
@@ -30,7 +30,7 @@ response
 
 ```json
 {
-	accessToken: 'dafjdkal123jhdjakdalf'
+    accessToken: 'string'
 }
 ```
 
@@ -42,18 +42,18 @@ GET response
 
 ```markdown
 [
-	{
-		id: '',
-		author: {
-			id: '',
-			nickname: '',
-			image: ''
-		}
-		category: 'string'
-		title: 'string',
-		tags: ['string', 'string'],
-	},
-	...
+    {
+        id: '',
+        author: {
+            id: '',
+            nickname: '',
+            image: ''
+        }
+        category: 'string'
+        title: 'string',
+        tags: ['string', 'string'],
+    },
+    ...
 ]
 ```
 
@@ -73,17 +73,17 @@ POST request
 
 ```
 Header : {
-	token : 'addjfkl123addfda',
+    token : 'addjfkl123addfda',
 }
 Body : [
-	{
-		id: '',
-		category: 'string'
-		title: 'string',
-		tags: ['string', 'string'],
-		content: 'string',
-	},
-	...
+    {
+        id: '',
+        category: 'string'
+        title: 'string',
+        tags: ['string', 'string'],
+        content: 'string',
+    },
+    ...
 ]
 ```
 
@@ -99,16 +99,16 @@ response
 
 ```markdown
 {
-	id: '',
-	author: {
-		id: '',
-		nickname: 'string',
-		image: 'string'
-	}
-	issuedDate: 'Date'
-	category: 'string'
-	title: 'string',
-	tags: ['string', 'string'],
-	content: 'string',
+    id: '',
+    author: {
+        id: '',
+        nickname: 'string',
+        image: 'string'
+    }
+    issuedDate: 'Date'
+    category: 'string'
+    title: 'string',
+    tags: ['string', 'string'],
+    content: 'string',
 }
 ```
