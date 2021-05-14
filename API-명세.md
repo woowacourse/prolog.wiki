@@ -24,7 +24,7 @@ request
 
 ```json
 {
-    accessToken: 'string'
+    accessToken: 'string',
 }
 ```
 
@@ -32,7 +32,7 @@ response
 
 ```json
 {
-    accessToken: 'string'
+    accessToken: 'string',
 }
 ```
 
