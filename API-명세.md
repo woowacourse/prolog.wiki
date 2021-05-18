@@ -1,38 +1,62 @@
-## 헤더
+## 회원 관리
 
 ### 사용자 정보 불러오기
 
-GET
+**Request**
 
-response
+```markdown
+GET /members/me HTTP/1.1
+Content-Type: application/json; charset=UTF-8
+Authorization : Bearer {accessToken} 
+```
+
+**Response**
 
 ```markdown
 {
-    id: '' ,
-    nickname: '',
-    image: '',
+    member: {
+	id: "int" ,
+	nickname: "String",
+	imageUrl: "String",
+	role: "String"
+    }
+}
+```
+### 로그인 요청
+
+**Request**
+
+```markdown
+POST /login/token HTTP/1.1
+Content-Type: application/json; charset=UTF-8
+
+{
+    code: "String"
 }
 ```
 
-### 로그인요청
+**Response**
 
-POST
-
-request
-
-(github 인증 토큰)
-
-```json
+```markdown
 {
-	accessToken: 'string',
+    accessToken: "String"
 }
 ```
 
-response
+### 로그인 실패
 
-```json
+**Response**
+
+```markdown
+HTTP/1.1 401 
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sun, 27 Dec 2020 04:32:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
 {
-	accessToken: 'string',
+    "message": "로그인에 실패했습니다."
 }
 ```
 
