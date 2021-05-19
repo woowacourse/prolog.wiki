@@ -1,3 +1,5 @@
+[🖇 API 명세](http://prolog.ap-northeast-2.elasticbeanstalk.com/docs/index.html) 
+
 ## 회원 관리
 
 ### 사용자 정보 불러오기
@@ -15,13 +17,14 @@ Authorization : Bearer {accessToken}
 ```markdown
 {
     member: {
-	id: "int" ,
-	nickname: "String",
-	imageUrl: "String",
-	role: "String"
+    id: "int" ,
+    nickname: "String",
+    imageUrl: "String",
+    role: "String"
     }
 }
 ```
+
 ### 로그인 요청
 
 **Request**
