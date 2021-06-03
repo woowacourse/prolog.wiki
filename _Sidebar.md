@@ -5,7 +5,7 @@
 - [[시나리오]]
 - [[테스트]]
 
-## 
+## 프로젝트 정보
 - [[API 명세]]
 - [UI Design](https://xd.adobe.com/view/fac630d8-51dc-4c6d-b479-947663a4b886-af95/)
 - [[배포 방법]]
