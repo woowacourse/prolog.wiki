@@ -20,6 +20,9 @@
 - [[서버 정보]]
 - [[에러 목록]]
 
+## 배포
+- [[배포 방법]]
+
 ## 프론트엔드
 - [커밋 컨벤션](https://github.com/woowacourse/prolog/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코드 컨벤션](https://github.com/woowacourse/prolog/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
@@ -30,6 +33,7 @@
 ## 회의록
 - [[6월 16일 회의록]]
 - [[6월 22일 회의록]]
+
 ## 운영
 - [[미션 목록]]
 - [[태그 목록]]
