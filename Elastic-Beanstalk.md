@@ -25,3 +25,16 @@ AWS Elastic Beanstalk는 AWS에 애플리케이션을 배포하는 가장 빠르
 ### 사용하는 EC2 인스턴스 ID 알아보기
 상태를 클릭하면 인스턴스들의 상태를 가져오고 확인합니다.
 ![](https://user-images.githubusercontent.com/63535027/134452115-c7e84ad5-8901-438b-92ea-d5dffad5a8b8.png)
+
+
+### .ebextensions 설정하기
+Elastic Beanstalk 설정을 위한 파일은 배포될 소스 bundle 의 root 디렉토리 아래 .ebextensions 폴더를 추가하고 해당 폴더 아래 설정 파일들을 추가하면 된다. 보통 ###.config 와 같이 작성되는데 확장자는 큰 의미는 없다. 만일 적용 순서가 중요한 설정일 경우 '00-xxx.config', '01-xxx.config' 와 같이 설정해주면 된다.
+- 시간 설정하기
+Elastic beanstalk 에서 신규로 만들어진 ec2 인스턴스의 시간은 기본적으로 UTC라 다음과 같은 commands 설정으로 로컬 타임으로 변경이 가능하다.
+```
+commands:
+  01remove_local:
+     command: "rm -rf /etc/localtime"
+  02link_seoul_zone:
+     command: "ln -s /usr/share/zoneinfo/Asia/Seoul /etc/localtime"
+```
