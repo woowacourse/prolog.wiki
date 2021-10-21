@@ -239,6 +239,6 @@ bool 쿼리는 복합 쿼리이다. 즉, 여러 조건을 조합하기 위해 bo
 
 
 ### 참고 자료
-[Elastic 가이드 북 - Elastic 가이드북](https://esbook.kimjmin.net/)
-[Elasticsearch Guide 7.15 | Elastic](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html)
+[Elastic 가이드 북 - Elastic 가이드북](https://esbook.kimjmin.net/)  
+[Elasticsearch Guide 7.15 | Elastic](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html)  
 
