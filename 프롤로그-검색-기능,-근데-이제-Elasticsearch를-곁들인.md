@@ -234,8 +234,11 @@ bool 쿼리는 복합 쿼리이다. 즉, 여러 조건을 조합하기 위해 bo
 	1. AWS EC2 대시보드에 접속해 환경에 알맞은 prolog-es-stack 인스턴스의 상태를 확인한다.
 	2. 인스턴스 연결성 검사에 실패한 경우라면 해당 인스턴스를 재부팅한다.
 	3. 브라운께 pem key를 전달받은 뒤 해당 인스턴스에 접속한다.
-	4. prolog/search 디렉토리로 이동해 `docker-compose -f docker-compose-{profile}.yml up -d`을 수행한다.
-	5. 끗
+	4. prolog/search 디렉토리로 이동해 `docker-compose -f docker-compose-{profile}.yml up -d`을 수행한다.  
+        5. prolog/search/mapping-index-and-sync 디렉토리로 이동해 다음 명령어를 수행한다.
+            - `chmod 744 mapping-index-and-sync.sh`
+            - `sh ./mapping-index-and-sync.sh`
+	6. 끗
 
 
 ### 참고 자료
