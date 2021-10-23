@@ -1,4 +1,3 @@
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fwoowacourse%2Fprolog%2Fwiki%2F%25ED%2594%2584%25EB%25A1%25A4%25EB%25A1%259C%25EA%25B7%25B8-%25EA%25B2%2580%25EC%2583%2589-%25EA%25B8%25B0%25EB%258A%25A5%252C-%25EA%25B7%25BC%25EB%258D%25B0-%25EC%259D%25B4%25EC%25A0%259C-Elasticsearch%25EB%25A5%25BC-%25EA%25B3%2581%25EB%2593%25A4%25EC%259D%25B8&count_bg=%23F1E24C&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
 ## 목차
 * [Elasticsearch란 무엇인가?](#elasticsearch란-무엇인가)
@@ -247,4 +246,5 @@ bool 쿼리는 복합 쿼리이다. 즉, 여러 조건을 조합하기 위해 bo
 
 
 [블로그에서 보기](https://joanne.tistory.com/279)
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fwoowacourse%2Fprolog%2Fwiki%2F%25ED%2594%2584%25EB%25A1%25A4%25EB%25A1%259C%25EA%25B7%25B8-%25EA%25B2%2580%25EC%2583%2589-%25EA%25B8%25B0%25EB%258A%25A5%252C-%25EA%25B7%25BC%25EB%258D%25B0-%25EC%259D%25B4%25EC%25A0%259C-Elasticsearch%25EB%25A5%25BC-%25EA%25B3%2581%25EB%2593%25A4%25EC%259D%25B8&count_bg=%23F1E24C&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
