@@ -1,5 +1,5 @@
-[🖇 API 명세](https://api.prolog.techcourse.co.kr/) 
-[🖇 DEV-API 명세](https://dev-api.prolog.techcourse.co.kr/) 
+- [🖇 API 명세](https://api.prolog.techcourse.co.kr/) 
+- [🖇 DEV-API 명세](https://dev-api.prolog.techcourse.co.kr/) 
 
 ## 회원 관리
 
