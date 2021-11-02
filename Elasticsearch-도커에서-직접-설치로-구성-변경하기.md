@@ -373,7 +373,7 @@ npm install pm2 -g
 pm2 start kibana-7.15.1-linux-x86_64/src/cli/cli.js --name kibana
 ```
 
-<img src = "https://user-images.githubusercontent.com/48412963/139758465-3609c60a-cead-4fe8-a61b-d6e3e1b1bd65.png" width="40%">
+<img src = "https://user-images.githubusercontent.com/48412963/139758465-3609c60a-cead-4fe8-a61b-d6e3e1b1bd65.png" width="40%">  
 username과 password는 bin/elasticsearch-setup-passwords interactive 시 지정해줬던 elastic user에 대한 password를 입력하면 된다.
 
 ### 링크 정리
