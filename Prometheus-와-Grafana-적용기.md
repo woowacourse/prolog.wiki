@@ -104,7 +104,7 @@ DataSource 를 클릭해 Prometheus 를 추가해야한다.
 
 이후, 대시보드 세팅에 들어가 원하는 서버의 변수를 다음과 같이 선언해주면 된다.
 
-<img src="https://user-images.githubusercontent.com/63535027/145700996-2fa6ff52-a10b-4bb9-b95f-99fa772b0674.png" height="80%" width="50%">
+<img src="https://user-images.githubusercontent.com/63535027/145700996-2fa6ff52-a10b-4bb9-b95f-99fa772b0674.png" height="80%" width="80%">
 
 
 또한 알람도 설정이 가능하다. 관련 내용은 [https://grafana.com/docs/grafana/latest/alerting/old-alerting/notifications/#slack](https://grafana.com/docs/grafana/latest/alerting/old-alerting/notifications/#slack) 참고!
