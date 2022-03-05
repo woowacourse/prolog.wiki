@@ -41,3 +41,6 @@
 - [[미션 목록]]
 - [[Prometheus 와 Grafana 적용기]]
 - [[Elastic Beanstalk]]
+
+## 기능
+- [[학습로그 작성 페이지]]
