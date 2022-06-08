@@ -43,6 +43,8 @@
 - 22.06.07
   - [학습로그](https://github.com/woowacourse/prolog/wiki/0607-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%95%99%EC%8A%B5%EB%A1%9C%EA%B7%B8)
   - [프로필](https://github.com/woowacourse/prolog/wiki/0607-%ED%9A%8C%EC%9D%98%EB%A1%9D-(%ED%94%84%EB%A1%9C%ED%95%84))
+- 22.06.08
+  - [프로필](https://github.com/woowacourse/prolog/wiki/0608-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%94%84%EB%A1%9C%ED%95%84)
 
 ## 운영
 - [[미션 목록]]
