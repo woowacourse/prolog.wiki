@@ -1,53 +1,67 @@
 # [[Home]]
+
 ## [[프로젝트 계획]]
+
 - [[프로젝트 계획 - 시즌5]]
 - [[프로젝트 계획 - 시즌3]]
 - [[프로젝트 계획 - 시즌1]]
 - [[프로젝트 계획 - 템플릿]]
 
 ## 프로젝트 정보
+
 - [[API 명세]]
-- [UI Design](https://xd.adobe.com/view/fac630d8-51dc-4c6d-b479-947663a4b886-af95/)
+- [UI Design](https://xd.adobe.com/view/fac630d8-51dc-4c6d-b479-947663a4b886-af95)
 - [[배포 방법]]
 - [[서버 정보]]
 - [[에러 목록]]
 - [[용어 사전]]
 
 ## 기술 문서
+
 - [[flyway-개요와-활용법]]
 - [[프롤로그 검색 기능, 근데 이제 Elasticsearch를 곁들인]]
 - [[Elasticsearch 도커에서 직접 설치로 구성 변경하기]]
 
 ## 운영
+
 - [[배너 작성법]]
 
 ## 프론트엔드
+
 - [커밋 컨벤션](https://github.com/woowacourse/prolog/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코드 컨벤션](https://github.com/woowacourse/prolog/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [[베타 배포하기]]
 
 ### 기능
+
 - [[학습로그 작성 페이지]]
 
 ## 백엔드
+
 - [[백엔드 코드 컨벤션]]
 - [[백엔드 cucumber를 이용한 인수테스트]]
 
 ## 협업
+
 - [[프론트엔드 백엔드 협업 방법]]
 - [[스토리맵]]
 - [[깃 브랜칭 전략]] 
 
 ## 회의록
+
 - [[회의록]]
+- 22.06.15
+  - [중간 회고](https://github.com/woowacourse/prolog/wiki/0615-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- 22.06.09
+  - [프로필](https://github.com/woowacourse/prolog/wiki/0609-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%94%84%EB%A1%9C%ED%95%84)
+- 22.06.08
+  - [프로필](https://github.com/woowacourse/prolog/wiki/0608-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%94%84%EB%A1%9C%ED%95%84)
 - 22.06.07
   - [학습로그](https://github.com/woowacourse/prolog/wiki/0607-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%95%99%EC%8A%B5%EB%A1%9C%EA%B7%B8)
   - [프로필](https://github.com/woowacourse/prolog/wiki/0607-%ED%9A%8C%EC%9D%98%EB%A1%9D-(%ED%94%84%EB%A1%9C%ED%95%84))
-- 22.06.08
-  - [프로필](https://github.com/woowacourse/prolog/wiki/0608-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%94%84%EB%A1%9C%ED%95%84)
-- 22.06.09
-  - [프로필](https://github.com/woowacourse/prolog/wiki/0609-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%94%84%EB%A1%9C%ED%95%84)
+
 ## 운영
+
 - [[미션 목록]]
 - [[Prometheus 와 Grafana 적용기]]
 - [[Elastic Beanstalk]]
