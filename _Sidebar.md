@@ -49,7 +49,7 @@
 
 ## 회의록
 
-- [[회의록]]
+- [회의록](https://github.com/woowacourse/prolog/wiki/meeting-log)
 - [22.06.15 중간 회고](https://github.com/woowacourse/prolog/wiki/0615-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - 22.06.09
   - [프로필](https://github.com/woowacourse/prolog/wiki/0609-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%94%84%EB%A1%9C%ED%95%84)
