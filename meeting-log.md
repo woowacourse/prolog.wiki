@@ -1,6 +1,7 @@
 # 회의록
 
 ## 2022
+- [[0718 회의록 역량 리포트 주간회의]]
 - [0714 회의록 -역량-리포트](https://github.com/woowacourse/prolog/wiki/22.07.14-%EC%97%AD%EB%9F%89-%EB%A6%AC%ED%8F%AC%ED%8A%B8-%EC%8A%A4%EC%BF%BC%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [[0711 역량 리포트 스쿼드 브레인스토밍 회의]]
 - [[0615 회의록]]
