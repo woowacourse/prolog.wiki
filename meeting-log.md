@@ -1,7 +1,7 @@
 # 회의록
 
 ## 2022
-- [[0724 회의록 역량 리포트 프론트엔드]]
+- [0724 회의록 역량 리포트 프론트엔드](https://github.com/woowacourse/prolog/wiki/0724-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%97%AD%EB%9F%89-%EB%A6%AC%ED%8F%AC%ED%8A%B8---%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C)
 - [[0723 회의록 역량 리포트 주간회의]]
 - [[0718 회의록 역량 리포트 주간회의]]
 - [0714 회의록 -역량-리포트](https://github.com/woowacourse/prolog/wiki/22.07.14-%EC%97%AD%EB%9F%89-%EB%A6%AC%ED%8F%AC%ED%8A%B8-%EC%8A%A4%EC%BF%BC%EB%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
