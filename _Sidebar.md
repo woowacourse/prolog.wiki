@@ -9,6 +9,7 @@
 
 ## 프로젝트 정보
 
+- [[온보딩]]
 - [[API 명세]]
 - [UI Design](https://xd.adobe.com/view/fac630d8-51dc-4c6d-b479-947663a4b886-af95)
 - [[브랜치 전략과 배포 방법]]
