@@ -51,7 +51,7 @@
   - [[22.07.19 인기있는 학습로그 관련 장애 대응]]
 - [[4기 PR 리뷰어 선정 및 머지기준]]
 
-## [[회의록]]
+## [회의록](https://github.com/woowacourse/prolog/wiki/meeting-log)
 
 ## 운영
 
