@@ -6,6 +6,6 @@
 
 ## [[개발 문서]]
 
-## 운영
+## [[운영]]
 
 ## [회의록](https://github.com/woowacourse/prolog/wiki/meeting-log)
