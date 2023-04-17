@@ -5,3 +5,10 @@ Welcome to the studylog wiki!
 - [[개발 문서]]
 - [[운영]]
 - [회의록](https://github.com/woowacourse/prolog/wiki/meeting-log)
+
+# 프롤로그 활동 시간
+
+- 주간 회의
+  - 월 3~4시
+- 작업 시간
+  - 수, 금 4~6시
