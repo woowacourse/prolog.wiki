@@ -80,3 +80,10 @@ docker desktop 들어가서 스프링 다시 재생
 [localhost](http://localhost/) 8080 고고
 
 ![image](https://github.com/woowacourse/prolog/assets/62413589/146848ae-120a-4e47-a660-6b80c735ef73)
+
+
+## 나는 이렇게 해서 해결했다 !!
+
+### 문제
+
+### 해결 방법
