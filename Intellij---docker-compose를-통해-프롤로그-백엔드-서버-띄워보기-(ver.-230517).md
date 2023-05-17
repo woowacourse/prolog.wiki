@@ -33,18 +33,20 @@
 - 이때, 로컬에서 13306번 포트나 9200 포트를 이미 사용하고 있다면 해당 포트를 사용하는 프로그램 종료 후 재실행
 - STATUS 항목에서 **Up xx minutes 뜨는지 확인**
 
+
 ---
 
 ### Flyway migrate 작업 진행하기
 
 - `gradlew`가 있는 위치로 이동 (/prolog/backend)
-<img width="467" alt="스크린샷 2023-05-17 오후 6 16 11" src="https://github.com/woowacourse/prolog/assets/46810837/46b9d59f-0cd4-4220-83c8-928c5159ecd4">
+<img width="500" alt="스크린샷 2023-05-17 오후 6 16 11" src="https://github.com/woowacourse/prolog/assets/46810837/46b9d59f-0cd4-4220-83c8-928c5159ecd4">
 
 
 - `gradlew flywayMigrate` 실행
-<img width="570" alt="스크린샷 2023-05-17 오후 6 17 05" src="https://github.com/woowacourse/prolog/assets/46810837/ba2a3814-b58b-4c4d-b278-9c2aef77758f">
+<img width="600" alt="스크린샷 2023-05-17 오후 6 17 05" src="https://github.com/woowacourse/prolog/assets/46810837/ba2a3814-b58b-4c4d-b278-9c2aef77758f">
 
-- BUILD SUCCESSFUL이 뜨는지 확인
+- **BUILD SUCCESSFUL**이 뜨는지 확인
+- 실패했다면 아직 DB docker가 완전히 띄워지지 않은 상태이기 때문에 재시도해주시면 됩니다.
 
 ---
 
@@ -92,5 +94,6 @@
 - localhost:8080/index.html 접속 후 Rest-docs 잘 나오는지 확인
 
 <img width="1465" alt="스크린샷 2023-05-17 오후 6 24 33" src="https://github.com/woowacourse/prolog/assets/46810837/6e7a8a76-9981-4e41-886e-d3d5098448bd">
-확인
+
+- 그럼 이제 즐거운 개발하시면 됩니다 😊
 
