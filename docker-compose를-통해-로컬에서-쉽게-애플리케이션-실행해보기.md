@@ -82,6 +82,8 @@ docker desktop 들어가서 스프링 다시 재생
 <img width=550 src="https://github.com/woowacourse/prolog/assets/62413589/146848ae-120a-4e47-a660-6b80c735ef73">
 
 
+---
+
 ### 다른 방법
 
 ### 문제
@@ -127,6 +129,10 @@ DB 관련 설정을 주석 처리하였습니다.
       - 8080:8080
 ```
 
-위와 같이 environment (환경변수)에 데이터베이스 url과 username, password를 설정해주었습니다.
-이때 localhost 대신 docker-compose 파일의 `db`에서 사용한 `container_name`인 `prolog-local-db`로 설정해주고, 인바운드로 접속하기 위해 3306 포트를 사용하였습니다.
+위와 같이 environment (환경변수)에 데이터베이스 url과 username, password를 설정해주었습니다.   
+
+이때 localhost 대신 docker-compose 파일의 `db`에서 사용한 `container_name`인 `prolog-local-db`로 설정해주고, 인바운드로 접속하기 위해 3306 포트를 사용하였습니다.  
+
+또한, restart 옵션으로 on-failure를 두어서 실패 시 (db가 늦게 떠서 스프링 컨테이너가 죽을 때) 재시도를 할 수 있도록 만들었습니다.  
+
 이후 docker-compose up -d, ./gradlew flywayMigrate를 진행하고 다시 스프링 컨테이너를 실행하면 잘 뜨게 됩니다.
