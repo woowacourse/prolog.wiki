@@ -135,4 +135,6 @@ DB 관련 설정을 주석 처리하였습니다.
 
 또한, restart 옵션으로 on-failure를 두어서 실패 시 (db가 늦게 떠서 스프링 컨테이너가 죽을 때) 재시도를 할 수 있도록 만들었습니다.  
 
-이후 docker-compose up -d, ./gradlew flywayMigrate를 진행하고 다시 스프링 컨테이너를 실행하면 잘 뜨게 됩니다.
+이후 `docker-compose up -d`, `./gradlew flywayMigrate`를 진행하고 다시 스프링 컨테이너를 실행하면 잘 뜨게 됩니다.
+
+(혹시 안 된다면 테이블 정보를 drop 시킨 뒤 다시 ./gradlew flywayMigrate를 실행해보세요!)
