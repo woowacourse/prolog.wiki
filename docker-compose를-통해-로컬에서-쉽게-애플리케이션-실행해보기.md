@@ -79,7 +79,54 @@ docker desktop 들어가서 스프링 다시 재생
 
 [localhost](http://localhost/) 8080 고고
 
-![image](https://github.com/woowacourse/prolog/assets/62413589/146848ae-120a-4e47-a660-6b80c735ef73)
+<img width=550 src="https://github.com/woowacourse/prolog/assets/62413589/146848ae-120a-4e47-a660-6b80c735ef73">
 
 
 ### 다른 방법
+
+### 문제
+<img width=650 src= "https://github.com/woowacourse/prolog/assets/46810837/720d6313-18bf-471c-992f-42a8bb47e4c7">
+
+위에서 제시한 방법으로 했더니 DB connection 관련 오류가 발생하였습니다. (`Connection Refused`)
+
+
+### 해결 방법
+도커에서 application-local.yml에 정의된 `jdbc:mysql://localhost:13306/prolog...`을 접근할 수 없습니다.
+도커에서 localhost는 컨테이너 자신의 주소를 가리키기 때문에 이런 문제가 발생합니다. (저희가 흔히 사용하는 PC의 127.0.0.1과는 다릅니다!)
+
+그래서 application-local.yml을 아래와 같이 수정하였습니다.
+```java
+...
+#spring:
+#  datasource:
+#    url: jdbc:mysql://localhost:13306/prolog?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Seoul
+#    username: root
+#    password: root
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+...
+```
+DB 관련 설정을 주석 처리하였습니다.
+
+그리고 docker-compose 파일을 아래와 같이 수정하였습니다. (db 부분은 위에 제시된 내용과 동일합니다.)
+```java
+  ... 
+
+  app:
+    container_name: prolog-local-server
+    restart: on-failure
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    depends_on:
+      - db
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://prolog-local-db:3306/prolog?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Seoul
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root
+    ports:
+      - 8080:8080
+```
+
+위와 같이 environment (환경변수)에 데이터베이스 url과 username, password를 설정해주었습니다.
+이때 localhost 대신 docker-compose 파일의 `db`에서 사용한 `container_name`인 `prolog-local-db`로 설정해주고, 인바운드로 접속하기 위해 3306 포트를 사용하였습니다.
+이후 docker-compose up -d, ./gradlew flywayMigrate를 진행하고 다시 스프링 컨테이너를 실행하면 잘 뜨게 됩니다.
