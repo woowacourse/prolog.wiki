@@ -1,5 +1,6 @@
 Welcome to the studylog wiki!
 
+- [새 위키 홈(임시)](https://github.com/woowacourse/prolog/wiki/new-home(%EC%9E%84%EC%8B%9C))
 - [[새로운 멤버를 위한 가이드]]
 - [[프로젝트 계획]]
 - [[개발 문서]]
