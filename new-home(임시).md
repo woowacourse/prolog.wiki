@@ -13,4 +13,4 @@
 > - 작업 시간
 >   - 수, 금 4~6시
 - [학습 고도화 근로 활동 가이드]()
-- [근로 활동 기록](https://github.com/woowacourse/prolog/wiki/%EA%B7%BC%EB%A1%9C-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D)
+- [회의록](https://github.com/woowacourse/prolog/wiki/%EA%B7%BC%EB%A1%9C-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D)
