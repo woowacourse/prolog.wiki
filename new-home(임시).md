@@ -16,4 +16,4 @@
 - [회의록](https://github.com/woowacourse/prolog/wiki/%EA%B7%BC%EB%A1%9C-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D)
 
 ## 아카이브(사용되지 않는 문서/최신화가 안된 문서)
-- [아카이브]()
+- [[아카이브]]
